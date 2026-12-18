@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">HASEEB LAUNCHER</string>
+    <string name="search_apps_hint">Search apps...</string>
+    <string name="control_center_title">Control Center</string>
+    <string name="animation_manager_title">Animation Manager</string>
+    <string name="launcher_settings_title">Launcher Studio</string>
+    <string name="switch_launcher">Switch Launcher</string>
+    <string name="set_default_launcher">Set Default</string>
+    <string name="nav_three_button_label">3-Button Nav</string>
+    <string name="recents_empty_title">No Recent Apps Yet</string>
+    <string name="recents_empty_subtitle">Launch an app from your home screen or drawer to see it here.</string>
+</resources>

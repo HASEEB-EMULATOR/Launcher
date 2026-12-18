@@ -1,0 +1,6 @@
+{
+  "name": "HASEEB LAUNCHER",
+  "description": "A liquid glass Android home launcher with realistic spring physics animations, an interactive iOS-style Control Center, Animation Manager, Launcher Switcher, and toggleable 3-button navigation bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
