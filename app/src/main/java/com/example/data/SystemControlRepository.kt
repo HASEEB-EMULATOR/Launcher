@@ -90,7 +90,7 @@ class SystemControlRepository(private val context: Context) {
                 val pkg = info.activityInfo.packageName
                 val appInfo = info.activityInfo.applicationInfo
                 val isSystem = (appInfo.flags and ApplicationInfo.FLAG_SYSTEM) != 0
-                val label = info.loadLabel(packageManager)?.toString()?.trim().orEmpty()
+                val label = info.loadLabel(packageManager).toString().trim()
                     .ifEmpty { pkg }
                 val icon = runCatching { info.loadIcon(packageManager) }.getOrNull()
                 AppItem(
@@ -153,7 +153,7 @@ class SystemControlRepository(private val context: Context) {
                 AppItem(
                     packageName = info.activityInfo.packageName,
                     activityName = info.activityInfo.name,
-                    label = info.loadLabel(packageManager)?.toString()?.trim().orEmpty()
+                    label = info.loadLabel(packageManager).toString().trim()
                         .ifEmpty { info.activityInfo.packageName },
                     icon = runCatching { info.loadIcon(packageManager) }.getOrNull(),
                     isSystemApp = true,
